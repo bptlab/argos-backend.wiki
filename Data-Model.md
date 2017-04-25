@@ -1,0 +1,1 @@
+![Data Model](https://github.com/bptlab/wiki-resources/blob/master/argos-backend/data-model-2.0.png)
