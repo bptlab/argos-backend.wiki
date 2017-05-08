@@ -1,3 +1,4 @@
 * Diagrams
   * [Data Model](https://github.com/bptlab/argos-backend/wiki/Data-Model)
+  * [Component Diagram](https://github.com/bptlab/argos-backend/wiki/Component-Diagram)
 * Conventions
