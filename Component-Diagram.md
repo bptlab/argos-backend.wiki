@@ -1,0 +1,1 @@
+![Component Diagram](https://github.com/bptlab/wiki-resources/blob/master/argos-backend/ArgosBackend_Architecture.jpg)
