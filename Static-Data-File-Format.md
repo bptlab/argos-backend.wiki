@@ -1,0 +1,73 @@
+## Example
+
+```xml
+<staticData>
+    <types>
+        <type>
+            <name>SuperTypeA</name>
+            <attributes>
+                <attribute>
+                    <name>AttributeA1</name>
+                </attribute>
+                <attribute>
+                    <name>AttributeA2</name>
+                </attribute>
+                	.
+                	.
+                	.
+            </attributes>
+            <childTypes>
+                <type>
+                    <name>SubTypeA</name>
+                    <attributes>
+                        .
+                        .
+                        .
+                    </attributes>
+                    <childTypes>
+                        .
+                        .
+                        .
+                    </childTypes>
+                </type>
+            </childTypes>
+        </type>
+	    .
+	    .
+	    .
+    </types>
+
+    <instances>
+        <instance>
+            <name>InstanceA</name>
+            <type>SuperTypeA</type>
+            <attributes>
+                <AttributeA1>ValueA1</AttributeA1>
+                <AttributeA2>ValueA2</AttributeA2>
+            </attributes>
+            <childInstances>
+                <instance>
+                    <name>SubInstanceA</name>
+                    <type>SubTypeA</type>
+                    <attributes>
+                        .
+                        .
+                        .
+                    </attributes>
+                    <childInstances>
+                        .
+                        .
+                        .
+                    </childInstances>
+                </instance>
+                	.
+                	.
+                	.
+            </childInstances>
+        </instance>
+	    .
+	    .
+	    .
+    </instances>
+</staticData>
+```
